@@ -5,6 +5,7 @@ How did retail prices of rice, lentils, palm oil and wheat flour change in Bangl
 My first original data project, built entirely on a phone with Kaggle notebooks, pandas and seaborn.
 
 **Notebook:** [Run it on Kaggle](https://www.kaggle.com/code/casualmahir/notebook7b3500a8bb)
+
 **Data:** [Bangladesh Food Prices (WFP data, CC0)](https://www.kaggle.com/datasets/usmanlovescode/bangladesh-food-prices-dataset)
 
 ## Key findings
@@ -28,6 +29,7 @@ My first original data project, built entirely on a phone with Kaggle notebooks,
 | Lentils (masur) | -19.6% | **3.8%** |
 
 \* Average of the first 12 months compared with the average of the last 12 months of each period.
+
 \** Standard deviation of the month-to-month % change in the average price.
 
 **3. Most volatile:**
